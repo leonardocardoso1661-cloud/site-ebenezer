@@ -609,3 +609,16 @@ footer input {
         margin: 0 auto;
     }
 }
+
+/* Fotos dos serviços na página "Serviços": caixa quadrada, igual às imagens (sem faixas e sem distorção) */
+.services-section .image-box {
+    height: auto;
+    aspect-ratio: 1 / 1;
+}
+
+.services-section .image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5%;
+}
